@@ -1,0 +1,14 @@
+[Unit]
+Description=Roblox analytics bot for Discord
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+WorkingDirectory=/opt/analytics-bot
+ExecStart=/opt/analytics-bot/.venv/bin/python bot.py
+Restart=always
+RestartSec=5
+User=analyticsbot
+
+[Install]
+WantedBy=multi-user.target

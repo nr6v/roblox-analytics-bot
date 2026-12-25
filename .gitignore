@@ -1,0 +1,14 @@
+# Secrets: never commit these
+.env
+.env.*
+!.env.example
+
+# Your players' data
+*.db
+*.db-*
+saved_reports/
+demo_reports/
+
+.venv/
+__pycache__/
+.DS_Store
